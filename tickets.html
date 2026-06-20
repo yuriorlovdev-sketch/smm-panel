@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tickets - Hein SMM</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+    background:#0f172a;
+    font-family:Inter,sans-serif;
+}
+
+.glass{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+}
+</style>
+</head>
+
+<body class="text-slate-200">
+
+<div class="flex min-h-screen">
+
+<!-- Sidebar -->
+<aside class="w-72 glass p-6">
+
+    <h1 class="text-3xl font-bold mb-8">
+        🚀 Hein SMM
+    </h1>
+
+    <nav class="space-y-3">
+
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/dashboard">Dashboard</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/services">Services</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/orders">Orders</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/add-funds">Add Funds</a>
+        <a class="block p-3 rounded-xl bg-indigo-600" href="/tickets">Tickets</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/profile">Profile</a>
+
+    </nav>
+
+</aside>
+
+<!-- Main -->
+<main class="flex-1 p-8">
+
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-8">
+
+        <div>
+            <h2 class="text-3xl font-bold">Support Tickets</h2>
+            <p class="text-slate-400">Get help from our support team 🎫</p>
+        </div>
+
+        <button class="bg-indigo-600 px-5 py-3 rounded-xl font-bold">
+            + New Ticket
+        </button>
+
+    </div>
+
+    <!-- Create Ticket -->
+    <div class="glass p-6 rounded-3xl mb-8">
+
+        <h3 class="text-xl font-bold mb-4">Create New Ticket</h3>
+
+        <form class="space-y-4">
+
+            <input type="text"
+                   placeholder="Subject"
+                   class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700">
+
+            <textarea placeholder="Describe your issue..."
+                      class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 h-32"></textarea>
+
+            <button class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-xl font-bold">
+                Submit Ticket
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Ticket List -->
+    <div class="glass p-6 rounded-3xl">
+
+        <h3 class="text-xl font-bold mb-6">My Tickets</h3>
+
+        <div class="space-y-4">
+
+            <!-- Ticket Item -->
+            <div class="bg-slate-900 p-5 rounded-xl border border-slate-800 flex justify-between items-center">
+
+                <div>
+                    <h4 class="font-bold">Payment not credited</h4>
+                    <p class="text-slate-400 text-sm">Ticket #1001 • KBZ Pay issue</p>
+                </div>
+
+                <span class="bg-yellow-500/20 text-yellow-400 px-3 py-1 rounded-full text-sm">
+                    Pending
+                </span>
+
+            </div>
+
+            <!-- Ticket Item -->
+            <div class="bg-slate-900 p-5 rounded-xl border border-slate-800 flex justify-between items-center">
+
+                <div>
+                    <h4 class="font-bold">Order not delivered</h4>
+                    <p class="text-slate-400 text-sm">Ticket #1002 • Instagram Followers</p>
+                </div>
+
+                <span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm">
+                    Answered
+                </span>
+
+            </div>
+
+            <!-- Ticket Item -->
+            <div class="bg-slate-900 p-5 rounded-xl border border-slate-800 flex justify-between items-center">
+
+                <div>
+                    <h4 class="font-bold">Need refund</h4>
+                    <p class="text-slate-400 text-sm">Ticket #1003 • Payment issue</p>
+                </div>
+
+                <span class="bg-red-500/20 text-red-400 px-3 py-1 rounded-full text-sm">
+                    Closed
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+</div>
+
+</body>
+</html>

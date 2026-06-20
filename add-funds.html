@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Funds - Hein SMM</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+    background:#0f172a;
+    font-family:Inter,sans-serif;
+}
+
+.glass{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+}
+</style>
+</head>
+
+<body class="text-slate-200">
+
+<div class="flex min-h-screen">
+
+<!-- Sidebar -->
+<aside class="w-72 glass p-6">
+
+    <h1 class="text-3xl font-bold mb-8">
+        🚀 Hein SMM
+    </h1>
+
+    <nav class="space-y-3">
+
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/dashboard">Dashboard</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/services">Services</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/orders">Orders</a>
+        <a class="block p-3 rounded-xl bg-indigo-600" href="/add-funds">Add Funds</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/tickets">Tickets</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/profile">Profile</a>
+
+    </nav>
+
+</aside>
+
+<!-- Main -->
+<main class="flex-1 p-8">
+
+    <!-- Header -->
+    <div class="mb-8">
+        <h2 class="text-3xl font-bold">Add Funds</h2>
+        <p class="text-slate-400">Top up your wallet using KBZPay or WavePay 💰</p>
+    </div>
+
+    <!-- Balance Card -->
+    <div class="glass p-6 rounded-3xl mb-8">
+        <p class="text-slate-400">Current Balance</p>
+        <h3 class="text-4xl font-bold text-green-400">$125.80</h3>
+    </div>
+
+    <!-- Payment Methods -->
+    <div class="grid md:grid-cols-2 gap-6">
+
+        <!-- KBZ Pay -->
+        <div class="glass p-6 rounded-3xl">
+
+            <h3 class="text-2xl font-bold mb-4">KBZ Pay</h3>
+
+            <p class="text-slate-400 mb-2">Account Number</p>
+            <p class="text-white font-bold text-xl mb-4">09XXXXXXXXX</p>
+
+            <p class="text-slate-400 mb-2">Name</p>
+            <p class="text-white font-bold mb-6">Hein SMM Admin</p>
+
+            <div class="bg-slate-900 p-4 rounded-xl text-sm text-slate-300">
+                💡 Transfer amount and upload transaction screenshot below
+            </div>
+
+        </div>
+
+        <!-- Wave Pay -->
+        <div class="glass p-6 rounded-3xl">
+
+            <h3 class="text-2xl font-bold mb-4">Wave Pay</h3>
+
+            <p class="text-slate-400 mb-2">Account Number</p>
+            <p class="text-white font-bold text-xl mb-4">09XXXXXXXXX</p>
+
+            <p class="text-slate-400 mb-2">Name</p>
+            <p class="text-white font-bold mb-6">Hein SMM Admin</p>
+
+            <div class="bg-slate-900 p-4 rounded-xl text-sm text-slate-300">
+                💡 Make sure transaction ID is correct
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Add Balance Form -->
+    <div class="glass p-8 rounded-3xl mt-8">
+
+        <h3 class="text-2xl font-bold mb-6">Submit Payment</h3>
+
+        <form class="space-y-5">
+
+            <div>
+                <label class="text-slate-300">Amount</label>
+                <input type="number"
+                       placeholder="Enter amount"
+                       class="w-full mt-2 p-4 rounded-xl bg-slate-900 border border-slate-700">
+            </div>
+
+            <div>
+                <label class="text-slate-300">Transaction ID</label>
+                <input type="text"
+                       placeholder="KBZ / Wave transaction ID"
+                       class="w-full mt-2 p-4 rounded-xl bg-slate-900 border border-slate-700">
+            </div>
+
+            <div>
+                <label class="text-slate-300">Payment Method</label>
+                <select class="w-full mt-2 p-4 rounded-xl bg-slate-900 border border-slate-700">
+                    <option>KBZ Pay</option>
+                    <option>Wave Pay</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="text-slate-300">Upload Screenshot</label>
+                <input type="file"
+                       class="w-full mt-2 p-4 rounded-xl bg-slate-900 border border-slate-700">
+            </div>
+
+            <button type="submit"
+                    class="w-full bg-green-600 hover:bg-green-700 py-4 rounded-xl font-bold">
+                Submit Payment 💰
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+</div>
+
+</body>
+</html>

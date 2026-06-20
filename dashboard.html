@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Hein SMM</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+    background:#0f172a;
+    font-family:Inter,sans-serif;
+}
+
+.glass{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.sidebar-item{
+    transition:.3s;
+}
+
+.sidebar-item:hover{
+    background:rgba(99,102,241,.15);
+}
+</style>
+</head>
+
+<body class="text-slate-200">
+
+<div class="flex min-h-screen">
+
+<!-- Sidebar -->
+<aside class="w-72 glass p-6">
+
+    <h1 class="text-3xl font-bold mb-8">
+        🚀 Hein SMM
+    </h1>
+
+    <nav class="space-y-3">
+
+        <a class="block p-3 rounded-xl bg-indigo-600" href="#">Dashboard</a>
+        <a class="block p-3 rounded-xl sidebar-item" href="#">New Order</a>
+        <a class="block p-3 rounded-xl sidebar-item" href="#">Services</a>
+        <a class="block p-3 rounded-xl sidebar-item" href="#">Orders</a>
+        <a class="block p-3 rounded-xl sidebar-item" href="#">Add Funds</a>
+        <a class="block p-3 rounded-xl sidebar-item" href="#">Tickets</a>
+        <a class="block p-3 rounded-xl sidebar-item" href="#">Profile</a>
+
+    </nav>
+
+</aside>
+
+<!-- Main -->
+<main class="flex-1 p-8">
+
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-8">
+
+        <div>
+            <h2 class="text-3xl font-bold">Dashboard</h2>
+            <p class="text-slate-400">Welcome back 👋</p>
+        </div>
+
+        <div class="glass px-5 py-3 rounded-xl">
+            Balance:
+            <span class="text-green-400 font-bold">$125.80</span>
+        </div>
+
+    </div>
+
+    <!-- Stats -->
+    <div class="grid md:grid-cols-4 gap-6">
+
+        <div class="glass p-6 rounded-2xl">
+            <p class="text-slate-400">Total Orders</p>
+            <h3 class="text-3xl font-bold mt-2">1,240</h3>
+        </div>
+
+        <div class="glass p-6 rounded-2xl">
+            <p class="text-slate-400">Active</p>
+            <h3 class="text-3xl font-bold mt-2">32</h3>
+        </div>
+
+        <div class="glass p-6 rounded-2xl">
+            <p class="text-slate-400">Completed</p>
+            <h3 class="text-3xl font-bold mt-2 text-green-400">1,180</h3>
+        </div>
+
+        <div class="glass p-6 rounded-2xl">
+            <p class="text-slate-400">Tickets</p>
+            <h3 class="text-3xl font-bold mt-2 text-yellow-400">4</h3>
+        </div>
+
+    </div>
+
+    <!-- New Order Box -->
+    <div class="glass p-8 rounded-3xl mt-8">
+
+        <h3 class="text-2xl font-bold mb-6">Quick Order</h3>
+
+        <div class="grid md:grid-cols-2 gap-4">
+
+            <select class="p-4 rounded-xl bg-slate-900 border border-slate-700">
+                <option>Instagram Followers</option>
+                <option>TikTok Followers</option>
+                <option>Facebook Likes</option>
+            </select>
+
+            <input type="number"
+                   placeholder="Quantity"
+                   class="p-4 rounded-xl bg-slate-900 border border-slate-700">
+
+        </div>
+
+        <input type="text"
+               placeholder="Profile Link"
+               class="w-full mt-4 p-4 rounded-xl bg-slate-900 border border-slate-700">
+
+        <button class="w-full mt-6 bg-indigo-600 hover:bg-indigo-700 py-4 rounded-xl font-bold">
+            Place Order 🚀
+        </button>
+
+    </div>
+
+    <!-- Recent Orders -->
+    <div class="glass p-8 rounded-3xl mt-8">
+
+        <h3 class="text-2xl font-bold mb-6">Recent Orders</h3>
+
+        <table class="w-full text-left">
+
+            <thead>
+                <tr class="text-slate-400 border-b border-slate-700">
+                    <th class="pb-3">ID</th>
+                    <th>Service</th>
+                    <th>Qty</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr class="border-b border-slate-800">
+                    <td class="py-4">#1001</td>
+                    <td>Instagram Followers</td>
+                    <td>1000</td>
+                    <td class="text-green-400">Completed</td>
+                </tr>
+
+                <tr class="border-b border-slate-800">
+                    <td class="py-4">#1002</td>
+                    <td>TikTok Likes</td>
+                    <td>5000</td>
+                    <td class="text-yellow-400">Processing</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+</div>
+
+</body>
+</html>

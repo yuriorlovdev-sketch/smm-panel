@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile - Hein SMM</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+    background:#0f172a;
+    font-family:Inter,sans-serif;
+}
+
+.glass{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+}
+</style>
+</head>
+
+<body class="text-slate-200">
+
+<div class="flex min-h-screen">
+
+<!-- Sidebar -->
+<aside class="w-72 glass p-6">
+
+    <h1 class="text-3xl font-bold mb-8">
+        🚀 Hein SMM
+    </h1>
+
+    <nav class="space-y-3">
+
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/dashboard">Dashboard</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/services">Services</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/orders">Orders</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/add-funds">Add Funds</a>
+        <a class="block p-3 rounded-xl hover:bg-indigo-600/20" href="/tickets">Tickets</a>
+        <a class="block p-3 rounded-xl bg-indigo-600" href="/profile">Profile</a>
+
+    </nav>
+
+</aside>
+
+<!-- Main -->
+<main class="flex-1 p-8">
+
+    <!-- Header -->
+    <div class="mb-8">
+        <h2 class="text-3xl font-bold">Profile Settings</h2>
+        <p class="text-slate-400">Manage your account, API key & security 🔐</p>
+    </div>
+
+    <!-- User Info -->
+    <div class="glass p-6 rounded-3xl mb-8">
+
+        <h3 class="text-xl font-bold mb-4">Account Info</h3>
+
+        <div class="grid md:grid-cols-2 gap-4">
+
+            <div>
+                <p class="text-slate-400">Username</p>
+                <p class="font-bold">heinhtetoo</p>
+            </div>
+
+            <div>
+                <p class="text-slate-400">Email</p>
+                <p class="font-bold">user@email.com</p>
+            </div>
+
+            <div>
+                <p class="text-slate-400">Balance</p>
+                <p class="font-bold text-green-400">$125.80</p>
+            </div>
+
+            <div>
+                <p class="text-slate-400">Account Type</p>
+                <p class="font-bold text-indigo-400">Premium User</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- API Key -->
+    <div class="glass p-6 rounded-3xl mb-8">
+
+        <h3 class="text-xl font-bold mb-4">API Access</h3>
+
+        <p class="text-slate-400 mb-2">Your API Key</p>
+
+        <div class="flex gap-3">
+
+            <input type="text"
+                   value="API-123456789-XYZ"
+                   readonly
+                   class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700">
+
+            <button class="bg-indigo-600 px-6 rounded-xl">
+                Copy
+            </button>
+
+        </div>
+
+        <p class="text-slate-500 text-sm mt-3">
+            Use this key for automated order integration.
+        </p>
+
+    </div>
+
+    <!-- Change Password -->
+    <div class="glass p-6 rounded-3xl">
+
+        <h3 class="text-xl font-bold mb-4">Change Password</h3>
+
+        <form class="space-y-4">
+
+            <input type="password"
+                   placeholder="Current Password"
+                   class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700">
+
+            <input type="password"
+                   placeholder="New Password"
+                   class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700">
+
+            <input type="password"
+                   placeholder="Confirm New Password"
+                   class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700">
+
+            <button class="bg-green-600 hover:bg-green-700 w-full py-4 rounded-xl font-bold">
+                Update Password
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+</div>
+
+</body>
+</html>
